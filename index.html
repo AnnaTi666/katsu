@@ -16,6 +16,10 @@
 
     <!-- Conecta o arquivo CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
+<link rel="preload" as="image" href="assets/logo.webp">
+<link rel="preload" as="image" href="assets/gfdg.webp">
 </head>
 
 <body>
@@ -307,6 +311,27 @@
 
     <!-- Conecta o arquivo JavaScript -->
     <script src="js/script.js"></script>
+
+    <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const imagens = document.querySelectorAll("img");
+
+    imagens.forEach((img, index) => {
+
+        img.loading = "eager";
+
+        if (index < 3) {
+            img.fetchPriority = "high";
+        } else {
+            img.fetchPriority = "low";
+        }
+
+    });
+
+});
+</script>
 
 </body>
 
