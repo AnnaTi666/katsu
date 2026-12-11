@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<link rel="icon" type="image/png" href="assets/logo.png">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Permite que o site se adapte a celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Katsu Shinkai | Portfólio</title>
+
+    <!-- Descrição do site -->
+    <meta name="description" content="Portfólio artístico de Katsu Shinkai">
+
+    <!-- Conecta o arquivo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
+<link rel="preload" as="image" href="assets/logo.webp">
+<link rel="preload" as="image" href="assets/gfdg.webp">
+</head>
+
+<body>
+
+   
+</footer>
+
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="js/script.js"></script>
+
+    
+<!-- CARREGAMENTO OTIMIZADO DE TODAS AS IMAGENS -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const imagens = document.querySelectorAll("img");
+
+    imagens.forEach((img, index) => {
+
+        img.loading = "eager";
+
+        if (index < 3) {
+            img.fetchPriority = "high";
+        } else {
+            img.fetchPriority = "low";
+        }
+
+    });
+
+});
+</script>
+
+</body>
+
+</html>
