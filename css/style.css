@@ -266,84 +266,6 @@ body {
 }
 
 
-/* =====================================
-   APRESENTAÇÃO
-===================================== */
-
-.intro-content {
-
-    display: flex;
-
-    align-items: center;
-    justify-content: center;
-
-    gap: 45px;
-
-    max-width: 900px;
-    margin: auto;
-}
-
-
-/* Imagem de apresentação */
-.intro-image img {
-
-    width: 200px;
-    max-width: 200px;
-    border-radius: 20%;
-
-    object-fit: contain;
-}
-
-
-/* Texto de apresentação */
-.intro-text {
-
-    max-width: 500px;
-
-    line-height: 1.8;
-}
-
-
-.intro-text h3 {
-    font-family: 'Katsu2', sans-serif;
-   font-size: 40px;
-    color: #ff4800;
-  -webkit-text-stroke: 0;
-    text-shadow:
-        2px 0 #4d0300,
-        -2px 0 #4d0300,
-        0 2px #4d0300,
-        0 -2px #4d0300,
-        1px 1px #4d0300,
-        -1px -1px #4d0300,
-        1px -1px #4d0300,
-        -1px 1px #4d0300;
-}
-
-
-.intro-text p {
-    font-size: 20px;
-    margin-bottom: 20px;
-
-    color: #ffffff;
-  -webkit-text-stroke: 0;
-    text-shadow:
-        2px 0 #000000,
-        -2px 0 #000000,
-        0 2px #000000,
-        0 -2px #000000,
-        1px 1px #000000,
-        -1px -1px #000000,
-        1px -1px #000000,
-        -1px 1px #000000;
-   
-}
-.section_intro{
-    background-color:  hwb(0 4% 92%);
-    margin-top: 40px;
-    padding: 20px;
-         
-}
 
 /* =====================================
    PORTFÓLIO
@@ -484,6 +406,8 @@ body {
     border-radius: 6px;
 
     transition: 0.3s;
+
+    height: 100%;
 }
 
 
@@ -666,6 +590,8 @@ body {
 
 }
 
-a {
+.commission-grid a {
     text-decoration: none;
+    color: inherit;
+    display: block;
 }

@@ -1,13 +1,13 @@
-
 /* =====================================
    CONFIGURAÇÕES GERAIS
 ===================================== */
-/*Importando a fonte*/
+
+/* Importando a fonte */
 @font-face {
     font-family: 'Katsu';
     src: url("../fonte/KLASIKAP.otf") format("opentype");
     font-weight: normal;
-    font-style: normal; 
+    font-style: normal;
 }
 
 @font-face {
@@ -16,6 +16,7 @@
     font-weight: normal;
     font-style: normal;
 }
+
 /* Remove margens e espaçamentos padrão */
 * {
     margin: 0;
@@ -26,22 +27,22 @@
 /* Rolagem suave ao clicar no menu */
 html {
     scroll-behavior: smooth;
+    min-height: 100%;
 }
 
 /* =====================================
-   FUNDO QUADRICULADO
+   ESTRUTURA DA PÁGINA
 ===================================== */
 
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 
     /* Fonte principal */
-   font-family: 'Katsu2', sans-serif;
-   font-size: 150%;
+    font-family: 'Katsu2', sans-serif;
+    font-size: 150%;
     letter-spacing: 2px;
-
-
-    /* Remove a margem padrão */
-    margin: 0;
 
     /* Cor de segurança do fundo */
     background-color: #ED5F00;
@@ -51,11 +52,10 @@ body {
        O segundo cria o padrão quadriculado.
     */
     background-image:
-
         linear-gradient(
             to bottom,
-          #f051128f,
-          #2400008f
+            #f051128f,
+            #2400008f
         ),
 
         conic-gradient(
@@ -74,6 +74,10 @@ body {
     color: #ffffff;
 }
 
+/* Faz o conteúdo ocupar o espaço disponível */
+main {
+    flex: 1;
+}
 
 /* =====================================
    CABEÇALHO
@@ -81,13 +85,10 @@ body {
 
 .header {
     width: 100%;
-
 }
-
 
 /* Banner superior */
 .banner {
-
     width: 100%;
     min-height: 320px;
 
@@ -109,11 +110,8 @@ body {
     text-align: center;
 }
 
-
 /* Conteúdo do banner */
 .banner-content h1 {
-
-
     font-family: 'Katsu', sans-serif;
     font-size: 70px;
     letter-spacing: 4px;
@@ -123,10 +121,7 @@ body {
     text-shadow: 2px 2px 5px black;
 }
 
-
 .banner-content p {
-    
-
     margin-top: 12px;
 
     color: #ff684d;
@@ -135,13 +130,11 @@ body {
     font-size: 15px;
 }
 
-
 /* =====================================
    MENU DE NAVEGAÇÃO
 ===================================== */
 
 .navbar {
-
     width: 100%;
     min-height: 67px;
 
@@ -158,28 +151,22 @@ body {
     z-index: 100;
 }
 
-
 /* Logo */
-
 .logo img {
     width: 200px;
     height: auto;
 }
 
-
 /* Lista do menu */
 .nav-links {
-
     display: flex;
     gap: 30px;
 
     list-style: none;
 }
 
-
 /* Links do menu */
 .nav-links a {
-
     color: white;
 
     text-decoration: none;
@@ -190,17 +177,13 @@ body {
     transition: 0.3s;
 }
 
-
 /* Efeito quando passa o mouse */
 .nav-links a:hover {
-
     color: #ff684d;
 }
 
-
 /* Botão do menu para celular */
 .menu-toggle {
-
     display: none;
 
     background: none;
@@ -212,4 +195,34 @@ body {
     cursor: pointer;
 }
 
+/* =====================================
+   RODAPÉ
+===================================== */
 
+.footer {
+    background-color: #211515;
+
+    position: relative;
+    min-height: 180px;
+
+    padding: 25px;
+
+    color: #e7c7bd;
+    font-size: 12px;
+    line-height: 2;
+
+    overflow: visible;
+}
+
+.gato-footer {
+    position: absolute;
+
+    width: 100%;
+    height: auto;
+
+    left: 0;
+    bottom: 0;
+
+    z-index: 2;
+    pointer-events: none;
+}

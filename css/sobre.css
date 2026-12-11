@@ -1,0 +1,622 @@
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+/* Importando a fonte */
+@font-face {
+    font-family: 'Katsu';
+    src: url("../fonte/KLASIKAP.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Katsu2';
+    src: url("../fonte/ComicNeueSansID.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Remove margens e espaçamentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Rolagem suave ao clicar no menu */
+html {
+    scroll-behavior: smooth;
+    min-height: 100%;
+}
+
+/* =====================================
+   ESTRUTURA DA PÁGINA
+===================================== */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    /* Fonte principal */
+    font-family: 'Katsu2', sans-serif;
+    font-size: 150%;
+    letter-spacing: 2px;
+
+    /* Cor de segurança do fundo */
+    background-color: #ED5F00;
+
+    /*
+       O primeiro degradê colore o fundo de cima para baixo.
+       O segundo cria o padrão quadriculado.
+    */
+    background-image:
+        linear-gradient(
+            to bottom,
+            #f051128f,
+            #2400008f
+        ),
+
+        conic-gradient(
+            #ED5F00 25%,
+            #D4310D 0% 50%,
+            #ED5F00 0% 75%,
+            #D4310D 0%
+        );
+
+    /* Tamanho dos quadradinhos */
+    background-size: auto, 80px 80px;
+
+    /* Faz o fundo acompanhar a tela */
+    background-attachment: fixed;
+
+    color: #ffffff;
+}
+
+/* Faz o conteúdo ocupar o espaço disponível */
+main {
+    flex: 1;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.header {
+    width: 100%;
+}
+
+/* Banner superior */
+.banner {
+    width: 100%;
+    min-height: 320px;
+
+    /* Imagem de fundo do banner */
+    background-image:
+        linear-gradient(
+            rgba(20, 10, 10, 0.65),
+            rgba(54, 2, 2, 0.65)
+        ),
+        url("../assets/BANNER TWITCH.webp");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Conteúdo do banner */
+.banner-content h1 {
+    font-family: 'Katsu', sans-serif;
+    font-size: 70px;
+    letter-spacing: 4px;
+
+    color: white;
+
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner-content p {
+    margin-top: 12px;
+
+    color: #ff684d;
+
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 67px;
+
+    background-color: #211515;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 5px 3%;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Logo */
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+/* Lista do menu */
+.nav-links {
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+/* Links do menu */
+.nav-links a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 150%;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Efeito quando passa o mouse */
+.nav-links a:hover {
+    color: #ff684d;
+}
+
+/* Botão do menu para celular */
+.menu-toggle {
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: white;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.footer {
+    background-color: #211515;
+
+    position: relative;
+    min-height: 180px;
+
+    padding: 25px;
+
+    color: #e7c7bd;
+    font-size: 12px;
+    line-height: 2;
+
+    overflow: visible;
+}
+
+.gato-footer {
+    position: absolute;
+
+    width: 100%;
+    height: auto;
+
+    left: 0;
+    bottom: 0;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* =====================================
+   APRESENTAÇÃO
+===================================== */
+
+.intro-content {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 45px;
+
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* Imagem de apresentação */
+.intro-image img {
+
+    width: 400px;
+    max-width: 400px;
+    border-radius: 50%;
+
+    object-fit: contain;
+}
+
+
+/* Texto de apresentação */
+.intro-text {
+
+    max-width: 500px;
+
+    line-height: 1.8;
+}
+
+
+.intro-text h3 {
+    font-family: 'Katsu2', sans-serif;
+   font-size: 40px;
+    color: #ff4800;
+  -webkit-text-stroke: 0;
+    text-shadow:
+        2px 0 #4d0300,
+        -2px 0 #4d0300,
+        0 2px #4d0300,
+        0 -2px #4d0300,
+        1px 1px #4d0300,
+        -1px -1px #4d0300,
+        1px -1px #4d0300,
+        -1px 1px #4d0300;
+}
+
+
+.intro-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
+
+    color: #ffffff;
+  -webkit-text-stroke: 0;
+    text-shadow:
+        2px 0 #000000,
+        -2px 0 #000000,
+        0 2px #000000,
+        0 -2px #000000,
+        1px 1px #000000,
+        -1px -1px #000000,
+        1px -1px #000000,
+        -1px 1px #000000;
+   
+}
+.section_intro{
+    background-color:  hwb(0 4% 92%);
+    margin-top: 40px;
+    padding: 20px;
+         
+}
+
+/* Títulos das seções */
+.section-title {
+
+   
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+
+.section-title h2 {
+
+    font-size: 27px;
+
+    color: #ffffff;
+
+    letter-spacing: 2px;
+}
+
+
+/* Linha abaixo dos títulos */
+.section-title span {
+
+    display: block;
+
+    width: 180px;
+    height: 4px;
+
+    background-color:   #ff4800;;
+    margin: 12px auto;
+}
+
+
+/* =====================================
+   LISTA DE COMISSÕES
+===================================== */
+
+.lista-comissoes {
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto;
+    color: #ffffff;
+}
+
+/* Título */
+
+.lista-titulo {
+    text-align: center;
+    font-family: 'Katsu', sans-serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Container das duas listas */
+
+.lista-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Cartões */
+
+.lista-card {
+    background-color: #211515;
+    border: 2px solid #ED5F00;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #00000040;
+}
+
+/* Cabeçalhos */
+
+.lista-card h3 {
+    background-color: #ED5F00;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-family: 'Katsu', sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+/* Listas */
+
+.lista-card ul {
+    list-style: none;
+    padding: 20px 25px;
+}
+
+/* Itens */
+
+.lista-card li {
+    padding: 10px 5px;
+    border-bottom: 1px solid #ffffff18;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* Ícones dos itens */
+
+.lista-faco li::before {
+    content: "✓";
+    color: #ff7b32;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.lista-nao-faco li::before {
+    content: "✕";
+    color: #ff684d;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* Efeito ao passar o mouse */
+
+.lista-card li:hover {
+    background-color: #ffffff0a;
+    padding-left: 12px;
+    transition: 0.2s;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .lista-container {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-titulo {
+        font-size: 25px;
+    }
+
+    .lista-card li {
+        font-size: 14px;
+    }
+
+}
+
+
+
+/* =====================================
+   SOBRE - SEÇÕES LADO A LADO
+===================================== */
+
+.sobre-extra {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Colunas */
+
+.sobre-coluna {
+    background-color: #211515;
+    border: 2px solid #ED5F00;
+    border-radius: 12px;
+    overflow: hidden;
+
+    padding-bottom: 20px;
+
+    box-shadow: 0 5px 15px #00000040;
+}
+
+/* Títulos */
+
+.sobre-coluna h2 {
+    background-color: #ED5F00;
+    color: white;
+
+    font-family: 'Katsu', sans-serif;
+    font-size: 21px;
+    text-align: center;
+
+    padding: 18px 10px;
+}
+
+/* Processo criativo */
+
+.processo-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    padding: 18px 20px;
+    border-bottom: 1px solid #ffffff18;
+}
+
+.processo-item span {
+    background-color: #ED5F00;
+    color: white;
+
+    min-width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.processo-item h3 {
+    color: #ff864b;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.processo-item p {
+    color: #e7c7bd;
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+/* Curiosidades */
+
+.curiosidade {
+    padding: 15px 20px;
+    border-bottom: 1px solid #ffffff18;
+}
+
+.curiosidade strong {
+    color: #ff864b;
+    font-size: 16px;
+}
+
+.curiosidade p {
+    color: #e7c7bd;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+/* =====================================
+   CHAMADA PARA COMISSÕES
+===================================== */
+
+.sobre-comissao {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 0 auto 60px;
+    padding: 30px 20px;
+
+    background-color: #211515;
+    border: 2px solid #ED5F00;
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.sobre-comissao h2 {
+    font-family: 'Katsu', sans-serif;
+    color: #ff864b;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.sobre-comissao p {
+    color: #e7c7bd;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.sobre-botao {
+    display: inline-block;
+
+    background-color: #ED5F00;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 13px 25px;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.sobre-botao:hover {
+    background-color: #ff864b;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   CELULAR
+===================================== */
+
+@media (max-width: 700px) {
+
+    .sobre-extra {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-coluna h2 {
+        font-size: 18px;
+    }
+
+    .sobre-comissao h2 {
+        font-size: 21px;
+    }
+
+}
