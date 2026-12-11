@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <link rel="icon" type="image/png" href="assets/logo.png">
+<html>
 
 <head>
     <meta charset="UTF-8">
@@ -18,8 +19,8 @@
     <link rel="stylesheet" href="css/ART.css">
 
     <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
-<link rel="preload" as="image" href="assets/logo.webp">
-<link rel="preload" as="image" href="assets/gfdg.webp">
+    <link rel="preload" as="image" href="assets/logo.webp">
+    <link rel="preload" as="image" href="assets/gfdg.webp">
 </head>
 
 <body>
@@ -51,44 +52,46 @@
     </main>
 
 
-    <!-- =========================
+    <footer class="footer">
+
+
+        <!-- =========================
          RODAPÉ
     ========================== -->
 
-  <footer class="footer">
+        <footer class="footer">
 
-    <p>© 2026 Katsu Shinkai</p>
-    <p>ZERO ACASO, 100% KATSU.</p>
+            <p>© 2026 Katsu Shinkai</p>
+            <p>ZERO ACASO, 100% KATSU.</p>
 
-    <img src="assets/Overlay FG.webp" class="gato-footer">
+            <img src="assets/Overlay FG.webp" class="gato-footer">
 
-</footer>
+        </footer>
 
 
-    <!-- Conecta o arquivo JavaScript -->
-    <script src="js/script.js"></script>
+        <!-- Conecta o arquivo JavaScript -->
+        <script src="js/script.js"></script>
 
-    <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
-<script>
-document.addEventListener("DOMContentLoaded", () => {
+        <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
 
-    const imagens = document.querySelectorAll("img");
+                const imagens = document.querySelectorAll("img");
 
-    imagens.forEach((img, index) => {
+                imagens.forEach((img, index) => {
 
-        img.loading = "eager";
+                    img.loading = "eager";
 
-        if (index < 3) {
-            img.fetchPriority = "high";
-        } else {
-            img.fetchPriority = "low";
-        }
+                    if (index < 3) {
+                        img.fetchPriority = "high";
+                    } else {
+                        img.fetchPriority = "low";
+                    }
 
-    });
+                });
 
-});
-</script>
-
+            });
+        </script>
 </body>
 
 </html>
