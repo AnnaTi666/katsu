@@ -1,0 +1,215 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+/*Importando a fonte*/
+@font-face {
+    font-family: 'Katsu';
+    src: url("../fonte/KLASIKAP.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal; 
+}
+
+@font-face {
+    font-family: 'Katsu2';
+    src: url("../fonte/ComicNeueSansID.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+/* Remove margens e espaçamentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Rolagem suave ao clicar no menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =====================================
+   FUNDO QUADRICULADO
+===================================== */
+
+body {
+
+    /* Fonte principal */
+   font-family: 'Katsu2', sans-serif;
+   font-size: 150%;
+    letter-spacing: 2px;
+
+
+    /* Remove a margem padrão */
+    margin: 0;
+
+    /* Cor de segurança do fundo */
+    background-color: #ED5F00;
+
+    /*
+       O primeiro degradê colore o fundo de cima para baixo.
+       O segundo cria o padrão quadriculado.
+    */
+    background-image:
+
+        linear-gradient(
+            to bottom,
+          #f051128f,
+          #2400008f
+        ),
+
+        conic-gradient(
+            #ED5F00 25%,
+            #D4310D 0% 50%,
+            #ED5F00 0% 75%,
+            #D4310D 0%
+        );
+
+    /* Tamanho dos quadradinhos */
+    background-size: auto, 80px 80px;
+
+    /* Faz o fundo acompanhar a tela */
+    background-attachment: fixed;
+
+    color: #ffffff;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.header {
+    width: 100%;
+
+}
+
+
+/* Banner superior */
+.banner {
+
+    width: 100%;
+    min-height: 320px;
+
+    /* Imagem de fundo do banner */
+    background-image:
+        linear-gradient(
+            rgba(20, 10, 10, 0.65),
+            rgba(54, 2, 2, 0.65)
+        ),
+        url("../assets/BANNER TWITCH.webp");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* Conteúdo do banner */
+.banner-content h1 {
+
+
+    font-family: 'Katsu', sans-serif;
+    font-size: 70px;
+    letter-spacing: 4px;
+
+    color: white;
+
+    text-shadow: 2px 2px 5px black;
+}
+
+
+.banner-content p {
+    
+
+    margin-top: 12px;
+
+    color: #ff684d;
+
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+
+.navbar {
+
+    width: 100%;
+    min-height: 67px;
+
+    background-color: #211515;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 5px 3%;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* Logo */
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+
+/* Lista do menu */
+.nav-links {
+
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+
+/* Links do menu */
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 150%;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+/* Efeito quando passa o mouse */
+.nav-links a:hover {
+
+    color: #ff684d;
+}
+
+
+/* Botão do menu para celular */
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: white;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
