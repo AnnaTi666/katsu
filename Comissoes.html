@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Permite que o site se adapte a celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Katsu Shinkai | Portfólio</title>
+
+    <!-- Descrição do site -->
+    <meta name="description" content="Portfólio artístico de Katsu Shinkai">
+
+    <!-- Conecta o arquivo CSS -->
+    <link rel="stylesheet" href="css/comissoes.css">
+
+    <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
+    <link rel="preload" as="image" href="assets/logo.webp">
+    <link rel="preload" as="image" href="assets/gfdg.webp">
+</head>
+
+<body>
+
+    <!-- =========================
+            CABEÇALHO DO SITE
+        ========================== -->
+
+    <header class="header">
+
+        <!-- Banner principal -->
+        <div class="banner">
+            <div class="banner-content">
+                <h1>KATSU SHINKAI</h1>
+                <p>ZERO ACASO, 100% KATSU</p>
+            </div>
+        </div>
+
+        <!-- Menu de navegação -->
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo"><img src="assets/logo.webp"></div>></a>
+
+            <!-- Botão do menu para celular -->
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">INÍCIO</a></li>
+                <li><a href="Sobre.html">SOBRE</a></li>
+                <li><a href="https://cara.app/catdrawbr">PORTFÓLIO</a></li>
+                <li><a href="Comissoes.html">COMISSÕES</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- =========================
+            CONTEÚDO PRINCIPAL
+        ========================== -->
+    <!-- APRESENTAÇÃO -->
+    <section class="section_intro" id="sobre">
+
+
+        <section class="videos-comissao">
+
+            <h2>MEUS TRABALHOS EM VÍDEO</h2>
+
+            <p>Confira alguns dos meus projetos!</p>
+
+            <div class="videos-grid">
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_1" title="Meu trabalho 1" allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_2" title="Meu trabalho 2" allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_3" title="Meu trabalho 3" allowfullscreen>
+                    </iframe>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </section>
+
+    <main id="inicio">
+
+
+
+    </main>
+
+
+    </main>
+
+
+    <footer class="footer">
+
+
+        <!-- =========================
+         RODAPÉ
+    ========================== -->
+
+        <footer class="footer">
+
+            <p>© 2026 Katsu Shinkai</p>
+            <p>ZERO ACASO, 100% KATSU.</p>
+
+            <img src="assets/Overlay FG.webp" class="gato-footer">
+
+        </footer>
+
+
+        <!-- Conecta o arquivo JavaScript -->
+        <script src="js/script.js"></script>
+
+        <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+
+                const imagens = document.querySelectorAll("img");
+
+                imagens.forEach((img, index) => {
+
+                    img.loading = "eager";
+
+                    if (index < 3) {
+                        img.fetchPriority = "high";
+                    } else {
+                        img.fetchPriority = "low";
+                    }
+
+                });
+
+            });
+        </script>
+</body>
+
+</html>
