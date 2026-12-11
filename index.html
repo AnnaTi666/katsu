@@ -18,8 +18,8 @@
     <link rel="stylesheet" href="css/style.css">
 
     <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
-<link rel="preload" as="image" href="assets/logo.webp">
-<link rel="preload" as="image" href="assets/gfdg.webp">
+    <link rel="preload" as="image" href="assets/logo.webp">
+    <link rel="preload" as="image" href="assets/gfdg.webp">
 </head>
 
 <body>
@@ -167,21 +167,21 @@
                     <p>Jaden K'tylyn</p>
                 </article>
 
-                 <article class="gallery-card">
+                <article class="gallery-card">
                     <img src="assets/Ilustração4.jpg" alt="Modelo VTuber">
                     <h4>Modelo VTuber</h4>
                     <p>Arte e modelagem Live2D</p>
                     <p>IVANES KAZU</p>
                 </article>
 
-                 <article class="gallery-card">
+                <article class="gallery-card">
                     <img src="assets/12.jpg" alt="Modelo VTuber">
                     <h4>Modelo VTuber</h4>
                     <p>Arte e modelagem Live2D</p>
                     <p>PRAGONI</p>
                 </article>
 
-                 <article class="gallery-card">
+                <article class="gallery-card">
                     <img src="assets/23.webp" alt="Modelo VTuber">
                     <h4>Modelo VTuber</h4>
                     <p>Arte e modelagem Live2D</p>
@@ -214,13 +214,13 @@
                     <p>Arte e designer</p>
                     <p>???</p>
                 </article>
-                  <article class="gallery-card">
+                <article class="gallery-card">
                     <img src="assets/1.webp" alt="Modelo VTuber">
                     <h4>Png-Tuber</h4>
                     <p>Arte e designer</p>
                     <p>Gami</p>
                 </article>
-                  <article class="gallery-card">
+                <article class="gallery-card">
                     <img src="assets/3.webp" alt="Modelo VTuber">
                     <h4>Png-Tuber</h4>
                     <p>Arte e designer</p>
@@ -248,12 +248,13 @@
 
             <div class="commission-grid">
 
-                <div class="commission-card" link="art.html">
-                    <h3>Ilustração</h3>
-                    <p>Artes digitais personalizadas.</p>
-                    <span>Consulte os valores</span>
-
-                </div>
+                <a href="art.htm" class="commission-link">
+                    <div class="commission-card">
+                        <h3>Ilustração</h3>
+                        <p>Artes digitais personalizadas.</p>
+                        <span>Consulte os valores</span>
+                    </div>
+                </a>
 
                 <div class="commission-card">
                     <h3>Live2D</h3>
@@ -287,7 +288,7 @@
 
             <!-- Substitua os links pelos seus perfis -->
             <div class="social-links">
-     <a href="https://discord.com/users/1270886609100996693" target="_blank">Discord</a>
+                <a href="https://discord.com/users/1270886609100996693" target="_blank">Discord</a>
 
             </div>
 
@@ -300,39 +301,39 @@
          RODAPÉ
     ========================== -->
 
-  <footer class="footer">
+    <footer class="footer">
 
-    <p>© 2026 Katsu Shinkai</p>
-    <p>ZERO ACASO, 100% KATSU.</p>
+        <p>© 2026 Katsu Shinkai</p>
+        <p>ZERO ACASO, 100% KATSU.</p>
 
-    <img src="assets/Overlay FG.webp" class="gato-footer">
+        <img src="assets/Overlay FG.webp" class="gato-footer">
 
-</footer>
+    </footer>
 
 
     <!-- Conecta o arquivo JavaScript -->
     <script src="js/script.js"></script>
 
     <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
-<script>
-document.addEventListener("DOMContentLoaded", () => {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
 
-    const imagens = document.querySelectorAll("img");
+            const imagens = document.querySelectorAll("img");
 
-    imagens.forEach((img, index) => {
+            imagens.forEach((img, index) => {
 
-        img.loading = "eager";
+                img.loading = "eager";
 
-        if (index < 3) {
-            img.fetchPriority = "high";
-        } else {
-            img.fetchPriority = "low";
-        }
+                if (index < 3) {
+                    img.fetchPriority = "high";
+                } else {
+                    img.fetchPriority = "low";
+                }
 
-    });
+            });
 
-});
-</script>
+        });
+    </script>
 
 </body>
 
