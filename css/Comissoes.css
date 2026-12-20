@@ -674,3 +674,167 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+/* MINI GALERIA KATSU */
+
+.mini-galeria {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.mini-galeria h2 {
+    color: #ED5F00;
+    font-family: Katsu;
+    letter-spacing: 3px;
+}
+
+.mini-galeria p {
+    color: #e7c7bd;
+    margin-bottom: 25px;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.galeria-item {
+    background: #211515;
+    border: 2px solid #D4310D;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.galeria-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #ED5F0055;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.05);
+}
+
+.galeria-info {
+    padding: 10px;
+    color: #e7c7bd;
+}
+
+.galeria-info h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.galeria-info span {
+    color: #ED5F00;
+    font-size: 12px;
+}
+
+/* IMAGEM AMPLIADA */
+
+.galeria-zoom {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: #000000e8;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.galeria-zoom img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.galeria-zoom span {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-item img {
+        height: 160px;
+    }
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.footer {
+    background-color: #211515;
+
+    position: relative;
+    min-height: 180px;
+
+    text-align: center;
+    padding: 25px;
+
+    color: #e7c7bd;
+    font-size: 12px;
+    line-height: 2;
+
+    overflow: visible;
+}
+
+
+.gato-footer {
+    position: absolute;
+
+    width: 100%;
+    height:auto;
+
+    left: 0;
+    bottom: 0;
+
+    display: block;
+    object-fit: fill;
+
+    z-index: 2;
+    pointer-events: none;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.footer {
+    width: 100%;
+    margin: 0;
+}

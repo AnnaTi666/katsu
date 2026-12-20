@@ -16,11 +16,7 @@
     <meta name="description" content="Portfólio artístico de Katsu Shinkai">
 
     <!-- Conecta o arquivo CSS -->
-    <link rel="stylesheet" href="css/comissoes.css">
-
-    <!-- PRÉ-CARREGAMENTO DAS IMAGENS -->
-    <link rel="preload" as="image" href="assets/logo.webp">
-    <link rel="preload" as="image" href="assets/gfdg.webp">
+    <link rel="stylesheet" href="css/Comissoes.css">
 </head>
 
 <body>
@@ -80,18 +76,60 @@
                 </div>
 
                 <div class="video-card">
-                    <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_2" title="Meu trabalho 2" allowfullscreen>
-                    </iframe>
-                </div>
-
-                <div class="video-card">
-                    <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO_3" title="Meu trabalho 3" allowfullscreen>
+                    <iframe src="https://www.youtube.com/embed/XK72WH-_2tI" title="Meu trabalho 2" allowfullscreen>
                     </iframe>
                 </div>
 
             </div>
 
         </section>
+
+
+        <section class="mini-galeria">
+            <h2>MINHA GALERIA</h2>
+            <p>Um pouquinho dos meus trabalhos ♡</p>
+
+            <div class="galeria-grid">
+
+
+
+                <div class="galeria-item">
+                    <img src="assets/Portifolio/vts_2026-12-07_05-25-48.webp" alt="Arte 3">
+                    <div class="galeria-info">
+                        <a href="https://comissaomory.carrd.co/" target="_blank">
+                            <h3>Moryme</h3>
+                        </a>
+                        <span>VTuber</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="assets/Portifolio/Captura_de_tela_2026-06-29_234412-removebg-preview.webp" alt="Arte 3">
+                    <div class="galeria-info">
+                        <a href="https://www.youtube.com/channel/UCy4KX4nndGfFYd9vD0LEumA" target="_blank">
+                            <h3>Jayden K'tylyn</h3>
+                        </a>
+                        <span>VTuber</span>
+                    </div>
+                </div>
+
+                 <div class="galeria-item">
+                    <img src="assets/Portifolio/Captura_de_tela_2026-06-29_234412-removebg-preview.webp" alt="Arte 3">
+                    <div class="galeria-info">
+                        <a href="https://aquamoonflare.carrd.co/" target="_blank">
+                            <h3>Aqua Moon Flare</h3>
+                        </a>
+                        <span>VTuber</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="galeria-zoom" id="galeriaZoom">
+            <span onclick="fecharGaleria()">×</span>
+            <img id="imagemAmpliada">
+        </div>
 
 
     </section>
@@ -105,47 +143,46 @@
 
     </main>
 
+    
+  <!-- =========================
+            RODAPÉ
+        ========================== -->
 
     <footer class="footer">
 
+        <p>© 2026 Katsu Shinkai</p>
+        <p>ZERO ACASO, 100% KATSU.</p>
 
-        <!-- =========================
-         RODAPÉ
-    ========================== -->
+        <img src="assets/Overlay FG.webp" class="gato-footer">
 
-        <footer class="footer">
-
-            <p>© 2026 Katsu Shinkai</p>
-            <p>ZERO ACASO, 100% KATSU.</p>
-
-            <img src="assets/Overlay FG.webp" class="gato-footer">
-
-        </footer>
+    </footer>
 
 
-        <!-- Conecta o arquivo JavaScript -->
-        <script src="js/script.js"></script>
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="js/script.js"></script>
 
-        <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
-        <script>
-            document.addEventListener("DOMContentLoaded", () => {
+    <!-- CARREGAMENTO ANTECIPADO DE TODAS AS IMAGENS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
 
-                const imagens = document.querySelectorAll("img");
+            const imagens = document.querySelectorAll("img");
 
-                imagens.forEach((img, index) => {
+            imagens.forEach((img, index) => {
 
-                    img.loading = "eager";
+                img.loading = "eager";
 
-                    if (index < 3) {
-                        img.fetchPriority = "high";
-                    } else {
-                        img.fetchPriority = "low";
-                    }
-
-                });
+                if (index < 3) {
+                    img.fetchPriority = "high";
+                } else {
+                    img.fetchPriority = "low";
+                }
 
             });
-        </script>
+
+        });
+    </script>
+
+
 </body>
 
 </html>
